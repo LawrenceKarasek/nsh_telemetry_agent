@@ -1,0 +1,68 @@
+{
+  "tenant_id": "tenant-demo",
+  "location_key": "NETWORK#N_12345#BATCH#105",
+  "batch_network_key": "BATCH#105#NETWORK#N_12345",
+  "location_id": "L_1001",
+  "network_id": "N_12345",
+  "batch_number": 105,
+  "timestamp": "2026-05-18T08:00:00.000000",
+  "error_data": {
+    "error_type": "dns",
+    "value": 3
+  },
+  "connection_data": [
+    {"type": "assoc", "percentage_val": 2.1, "is_critical": false},
+    {"type": "auth", "percentage_val": 4.8, "is_critical": false},
+    {"type": "dhcp", "percentage_val": 9.5, "is_critical": true},
+    {"type": "dns", "percentage_val": 12.7, "is_critical": true},
+    {"type": "success", "percentage_val": 70.9, "is_critical": false}
+  ],
+  "ssids": [
+    {
+      "ssidNumber": 3,
+      "types": [
+        {
+          "type": "dns",
+          "count": 84,
+          "clientMac_count": 29,
+          "serial_count": 7,
+          "percent_error": 63.2
+        }
+      ]
+    }
+  ],
+  "serials": [
+    {
+      "serial": "Q2XX-AAAA-BBBB",
+      "connectionStats": {
+        "assoc": 1,
+        "auth": 2,
+        "dhcp": 9,
+        "dns": 14,
+        "success": 74
+      }
+    }
+  ],
+  "config_data": [
+    {
+      "ssid_number": 3,
+      "error_type": "dns",
+      "ssid_config": {
+        "name": "Corporate WiFi",
+        "authMode": "wpa2-enterprise",
+        "dnsRewrite": false,
+        "vlan": 120
+      }
+    }
+  ],
+  "name": "Los Angeles Main Office",
+  "Customer Site Id": "SITE-1001",
+  "Location Street": "123 Main St",
+  "Location Street2": "Suite 400",
+  "Location City": "Los Angeles",
+  "Location State": "CA",
+  "Location Zip (Postal Code)": "90017",
+  "Location Country": "US",
+  "Latitude": "34.0522",
+  "Longitude": "-118.2437"
+}
